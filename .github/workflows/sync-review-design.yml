@@ -3,7 +3,8 @@ name: Sync review-design
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 16 * * 1"
+    - cron: "35 0 * * 2"
+      timezone: Asia/Shanghai
 
 permissions:
   contents: write

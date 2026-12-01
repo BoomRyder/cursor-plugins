@@ -3,7 +3,8 @@ name: Sync aihero
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 16 * * 1"
+    - cron: "17 0 * * 2"
+      timezone: Asia/Shanghai
 
 permissions:
   contents: write
