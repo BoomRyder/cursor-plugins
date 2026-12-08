@@ -1,8 +1,15 @@
 {
   "repository": "https://github.com/anthropics/skills",
-  "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
   "ref": "main",
   "version": "1.0.0",
   "license": "Apache-2.0",
-  "paths": ["skills/docx", "skills/pdf", "skills/pptx", "skills/xlsx", "THIRD_PARTY_NOTICES.md", "LICENSE"]
+  "paths": [
+    "skills/docx",
+    "skills/pdf",
+    "skills/pptx",
+    "skills/xlsx",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ]
 }
