@@ -4,5 +4,10 @@
   "ref": "main",
   "version": "7.0.2",
   "license": "MIT",
-  "paths": [".cursor-plugin", "skills", "hooks", "LICENSE"]
+  "paths": [
+    ".cursor-plugin",
+    "skills",
+    "hooks",
+    "LICENSE"
+  ]
 }
