@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/anthropics/claude-plugins-official",
-  "commit": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+  "commit": "13c93bde72a6e3b1d001eab1bec73f9177f4fe1c",
   "ref": "main",
   "version": "1.0.0",
   "license": "Apache-2.0",
